@@ -58,7 +58,7 @@ This remake aims to:
 
 I provide the modern implementation under the [MIT License](LICENSE). That license does not establish reuse rights for historical game material, third-party artwork, or Star Trek trademarks. Distribution in books or magazines alone does not establish public-domain status.
 
-The artwork in `client/public/star-trek-lives.jpeg` and `client/public/social-card.png` has no documented source or reuse permission in this repository. The former is also referenced by the social preview metadata in `client/index.html`. I still need to confirm sources and applicable permissions or choose replacement artwork.
+I exclude historical illustrations and third-party screenshots from this distribution because their sources and reuse permissions are unverified. Social previews do not specify an image.
 
 Star Trek names, characters, and related marks belong to their respective owners. This is a fan project; the MIT license does not grant trademark rights.
 

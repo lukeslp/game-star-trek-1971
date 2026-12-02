@@ -41,7 +41,7 @@ Run `pnpm check` for TypeScript checking. There is no test script configured.
 
 ## Current limits
 
-The pages under `/variants/` are separate interface experiments, not alternate skins for the React game. Some are incomplete; see [the variants README](client/public/variants/README.md). Fonts and analytics load from external services. Artwork sources and reuse permissions still need confirmation; see [CREDITS.md](CREDITS.md).
+The pages under `/variants/` are separate interface experiments, not alternate skins for the React game. Some are incomplete; see [the variants README](client/public/variants/README.md). Fonts and analytics load from external services. I exclude historical illustrations and third-party screenshots with unverified reuse permissions; see [CREDITS.md](CREDITS.md).
 
 ## How it plays
 
@@ -94,4 +94,4 @@ Original game: Mike Mayfield (1971)
 
 ## License
 
-The implementation is licensed under [MIT](LICENSE). Third-party artwork and Star Trek trademarks are separate from that license; see [CREDITS.md](CREDITS.md).
+The implementation is licensed under [MIT](LICENSE). Historical game material and Star Trek trademarks are separate from that license; see [CREDITS.md](CREDITS.md).
