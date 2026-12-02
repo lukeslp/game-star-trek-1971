@@ -19,6 +19,7 @@ build/
 .idea/
 *.swp
 *.swo
+*.bak
 *~
 
 # OS generated files

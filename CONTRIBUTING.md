@@ -76,20 +76,30 @@ To preserve the classic experience:
 
 ## Development Setup
 
+Use Node.js `^20.19.0 || >=22.12.0` and the pnpm version pinned in `package.json`.
+
 ```bash
 # Clone the repository
 git clone https://github.com/lukeslp/game-star-trek-1971.git
 cd game-star-trek-1971
 
 # Install dependencies
-npm install
+pnpm install --frozen-lockfile
 
 # Start development server
-npm run dev
+pnpm dev
+
+# Check TypeScript
+pnpm check
 
 # Build for production
-npm run build
+pnpm build
+
+# Start the production server
+pnpm start
 ```
+
+Open `http://localhost:3000/` by default. Vite may select another port during development if 3000 is busy. See the [README](README.md#running-it) for subdirectory deployment settings and current limits.
 
 ## Questions?
 
@@ -98,8 +108,3 @@ Feel free to open an issue for any questions about contributing.
 ## License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
-
----
-
-**Author**: Luke Steuber (dr.eamer.dev)
-**Project**: Star Trek 1971 Recreation

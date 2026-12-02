@@ -1,298 +1,38 @@
-# Star Trek 1971 - UX Variants
+# Star Trek 1971 - Interface Variants
 
-## Overview
+I use these standalone HTML pages to explore different interfaces for Star Trek 1971. They are demos with placeholder commands and demo data, separate from the playable React game.
 
-This directory contains **5 distinct UX interpretations** of Star Trek 1971, each exploring different modern design paradigms while maintaining identical game mechanics.
+## Running the demos
 
-**Visit**: `/games/startrek/variants/` to see the variant selector and try each one.
+From the repository root, follow the [development setup](../../../README.md#running-it), run `pnpm dev`, and open `http://localhost:3000/variants/`. Use the port Vite prints if 3000 is busy.
 
----
+After `pnpm build` and `pnpm start`, the same URL serves the production files. With a custom base path, append `variants/` to that path, for example `/games/star-trek/variants/`.
 
-## The Five Variants
+## Interfaces
 
-### 1. Brutalist Terminal (`/brutalist/`)
-**Philosophy**: Form follows function. Raw utility over aesthetics.
+| Directory | Interface | Design elements |
+|-----------|-----------|-----------------|
+| `brutalist/` | Brutalist Terminal | Black, white, and red; monospace text; ASCII sector display |
+| `neumorphic/` | Neumorphic Space Command | Soft shadows, rounded panels, Space Grotesk font |
+| `glass/` | Glassomorphism HUD | Translucent panels, backdrop blur, Orbitron font |
+| `mobile/` | Mobile Card Interface | Bottom navigation, modal sheets, touch controls, Inter font |
+| `cyberpunk/` | Cyberpunk Neon Terminal | Neon colors, CRT effects, Share Tech Mono and Rajdhani fonts |
+| `tng/` | The Next Generation LCARS | LCARS-style panels, sensor grid, Antonio font |
 
-**Design Elements**:
-- Pure black/white/red color scheme
-- Monospace font only (Courier New)
-- ASCII art for all graphics
-- Zero border-radius (sharp edges)
-- Dense information display
-- Scanline CRT effect
-- Blinking text cursor
-- Terminal-first interaction
+Each directory contains an `index.html` with inline styles and JavaScript. The selector is `index.html` in this directory.
 
-**Best For**:
-- Keyboard power users
-- Minimalism enthusiasts
-- Those who want pure function
-- Accessibility (high contrast)
-- Low bandwidth/old hardware
+## Current limits
 
-**Inspiration**: Unix terminals, DOS games, brutalist architecture
+These pages do not use the React game's `GameEngine` or `CommandProcessor`. Commands often display placeholder responses rather than changing a mission state. The Brutalist and TNG pages reference `shared/game-core.js`, which is absent from this repository. They need further integration before they can provide full gameplay.
 
----
-
-### 2. Neumorphic Space Command (`/neumorphic/`)
-**Philosophy**: Tactile depth through soft shadows.
-
-**Design Elements**:
-- Soft blue-gray palette (#e4e9f2)
-- Dual light/dark shadows for depth
-- 20px border-radius everywhere
-- Embossed/debossed buttons
-- Floating panel effects
-- Subtle gradients
-- Space Grotesk font
-
-**Best For**:
-- Desktop users
-- Those who want calm, comfortable UI
-- Fans of soft UI trend
-- Long gaming sessions (easy on eyes)
-
-**Inspiration**: Soft UI trend (2020s), tactile interfaces, neumorphism movement
-
----
-
-### 3. Glassomorphism HUD (`/glass/`)
-**Philosophy**: Layered transparency with frosted glass.
-
-**Design Elements**:
-- Backdrop blur (frosted glass effect)
-- 10-15% opacity panels
-- Animated gradient background
-- Neon blue/purple/pink accents
-- Orbitron font
-- Holographic sensor grid
-- Floating stars background
-- Translucent overlays
-
-**Best For**:
-- Visual appeal
-- Modern aesthetics fans
-- Those who want "sci-fi" feel
-- Showcasing browser capabilities
-
-**Inspiration**: macOS Big Sur, iOS 15+, modern sci-fi UI
-
----
-
-### 4. Mobile Card Interface (`/mobile/`)
-**Philosophy**: Optimized for touch, one-handed use.
-
-**Design Elements**:
-- Bottom navigation bar
-- Swipe-up modal sheets
-- Large 60px+ touch targets
-- Card-based layout
-- Inter font
-- Haptic vibration feedback
-- Sheet handle affordance
-- Thumb-zone optimized controls
-
-**Best For**:
-- Mobile phones
-- Touch-first users
-- One-handed play
-- iOS/Android app feel
-- Commuters, casual play
-
-**Inspiration**: iOS/Android design guidelines, Tinder swipe UI, modern mobile apps
-
----
-
-### 5. Cyberpunk Neon Terminal (`/cyberpunk/`)
-**Philosophy**: Retro-future aesthetic with maximum atmosphere.
-
-**Design Elements**:
-- Pure black background (#000)
-- Neon pink/cyan/yellow palette
-- CRT scanline shader
-- Glitch text animations
-- Chromatic aberration
-- Share Tech Mono + Rajdhani fonts
-- Angular clipping (cut corners)
-- Neon glow effects
-
-**Best For**:
-- Atmosphere/immersion
-- Cyberpunk aesthetic fans
-- Those who want personality
-- Screenshot-worthy visuals
-- Streamers (looks cool on camera)
-
-**Inspiration**: Blade Runner, Cyberpunk 2077, 1980s arcade cabinets, Matrix
-
----
-
-## Technical Implementation
-
-### Shared Game Logic
-All variants share the same core game mechanics:
-- Galaxy generation
-- Combat system
-- Navigation
-- Resource management
-- Win/loss conditions
-
-### Variant-Specific
-Each variant has unique:
-- HTML structure
-- CSS styling (400-600 lines each)
-- UI update functions
-- Event bindings
-- Visual effects
-
-### File Structure
-```
-/variants/
-  index.html              # Variant selector
-  README.md               # This file
-  
-  brutalist/
-    index.html            # Self-contained variant
-  
-  neumorphic/
-    index.html
-  
-  glass/
-    index.html
-  
-  mobile/
-    index.html
-  
-  cyberpunk/
-    index.html
-  
-  shared/                 # Future: extracted game logic
-    game-core.js          # (Pending integration)
-```
-
----
-
-## Design Decisions
-
-### Why 5 Variants?
-
-1. **Explore Design Space**: Each represents a valid 2025 design trend
-2. **User Preference**: Some prefer minimal, others maximal
-3. **Context Matters**: Desktop vs mobile, casual vs focused
-4. **Educational**: Showcases different design approaches
-5. **Portfolio**: Demonstrates range and design skills
-
-### What's Different?
-
-**Visual Design**: Colors, shadows, shapes, typography  
-**Interaction Model**: Terminal vs GUI vs touch  
-**Information Density**: Minimal vs balanced vs dense  
-**Atmosphere**: Utilitarian vs calm vs dramatic  
-
-**What's The Same**: All game mechanics, rules, balance
-
----
-
-## Usage Guidelines
-
-### For Players
-
-**Try Multiple Variants!** Each offers a different experience:
-- Morning coffee? Try Neumorphic for calm focus
-- Late night? Cyberpunk for atmosphere
-- On phone? Mobile variant is optimized
-- Just want to play? Brutalist gets out of your way
-
-### For Developers
-
-**Learn From Each**:
-- Brutalist: Accessibility, keyboard nav
-- Neumorphic: Shadow depth, tactile feedback
-- Glassomorphism: Blur effects, layering
-- Mobile: Touch optimization, gestures
-- Cyberpunk: Visual effects, personality
-
-**Copy/Adapt**: All code is clean, commented, and ready to learn from.
-
----
-
-## Performance Notes
-
-### Lightest
-**Brutalist** (~15KB total, no images, minimal CSS)
-
-### Most Intensive
-**Glassomorphism** (~25KB, backdrop-filter can be GPU-heavy)  
-**Cyberpunk** (~25KB, multiple animations and effects)
-
-### Mobile Optimized
-**Mobile variant** specifically designed for touch devices with reduced effects.
-
----
-
-## Future Enhancements
-
-Potential additions:
-- **Shared game core**: Extract logic into one file, import in all variants
-- **Variant switcher**: Switch between variants mid-game
-- **Custom variants**: Let users create their own themes
-- **More variants**: Terminal-punk, Windows 95, Retro LCD, etc.
-- **Full integration**: Connect to complete Star Trek game logic
-
----
-
-## Accessibility
-
-### Best for Screen Readers
-1. **Brutalist** - Pure text, high contrast
-2. **Neumorphic** - Clear labels, good contrast
-3. **Mobile** - ARIA labels, semantic HTML
-
-### Best for Keyboard Users
-1. **Brutalist** - Terminal-first design
-2. **Cyberpunk** - Command-line optimized
-
-### Best for Touch
-1. **Mobile** - Designed for it
-2. **Neumorphic** - Large tap targets
-
-### Best for Visual Impairment
-1. **Brutalist** - Maximum contrast (black/white)
-2. **Cyberpunk** - High contrast neon
-
-All variants support:
-- Keyboard navigation
-- Focus indicators
-- Semantic HTML
-- Reduced motion preferences
-
----
+Fonts load from Google Fonts, and the pages include external analytics. Blur and animation effects can affect performance. Keyboard, touch, and accessibility behavior need browser testing; the presence of a particular visual style does not establish accessibility support.
 
 ## Credits
 
-**Original Game**: Mike Mayfield (1971), Bob Leedom (1974)  
-**Modern Implementation**: Luke Steuber (2025)  
-**UX Variants**: Exploring contemporary design languages  
+Original game: Mike Mayfield (1971). Super Star Trek: Bob Leedom (1974).
 
-**Design Influences**:
-- Brutalism: Craigslist, early web, Unix terminals
-- Neumorphism: Apple design, Dribbble soft UI trend
-- Glassomorphism: iOS 15+, Windows 11, modern web
-- Mobile: iOS HIG, Material Design 3, native apps
-- Cyberpunk: Blade Runner, CP2077, retro computing
-
----
+Design influences include Unix terminals, DOS, brutalist web design, Apple interface styles, Material Design, Blade Runner, Cyberpunk 2077, and arcade terminals.
 
 ## License
 
-Same as main Star Trek 1971 implementation.
-
-Free for personal and educational use.  
-Attribution appreciated.
-
----
-
-**Experience the same game 5 different ways. Choose your aesthetic. Command your starship.**
-
-*Visit `/games/startrek/variants/` to begin.*
-
+The implementation is licensed under [MIT](../../../LICENSE). See [CREDITS.md](../../../CREDITS.md) for third-party material and trademark limits.

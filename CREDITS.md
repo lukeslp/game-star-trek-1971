@@ -34,7 +34,7 @@ Mike Mayfield created the original Star Trek game while in high school, inspired
 **Modern Web Implementation**
 - Faithful recreation of classic gameplay mechanics
 - Enhanced with modern GUI while preserving retro terminal aesthetic
-- Built with: React 19, TypeScript, Tailwind CSS 4
+- Built with: React 18, TypeScript, Tailwind CSS 4
 - Maintains authentic command-line interface experience
 
 ## Research Sources
@@ -56,16 +56,20 @@ This remake aims to:
 
 ## Intellectual Property
 
-The original Star Trek game entered the public domain through widespread distribution in BASIC programming books and magazines. The Star Trek name and universe are trademarks of CBS Studios Inc. This game is a non-commercial fan project created for educational and historical preservation purposes.
+I provide the modern implementation under the [MIT License](LICENSE). That license does not establish reuse rights for historical game material, third-party artwork, or Star Trek trademarks. Distribution in books or magazines alone does not establish public-domain status.
+
+The artwork in `client/public/star-trek-lives.jpeg` and `client/public/social-card.png` has no documented source or reuse permission in this repository. The former is also referenced by the social preview metadata in `client/index.html`. I still need to confirm sources and applicable permissions or choose replacement artwork.
+
+Star Trek names, characters, and related marks belong to their respective owners. This is a fan project; the MIT license does not grant trademark rights.
 
 ## Technology Stack
 
-- **Frontend Framework**: React 19
+- **Frontend Framework**: React 18
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS 4 with custom retro terminal theme
 - **Font**: Share Tech Mono (Google Fonts)
 - **Build Tool**: Vite
-- **Deployment**: Static web hosting
+- **Deployment**: Static files served by Express in production
 
 ## Special Thanks
 
@@ -73,10 +77,4 @@ To the early computer enthusiasts and hobbyist programmers who kept this game al
 
 ## License
 
-This remake is released as open source software. The game mechanics and design are based on the public domain original. Modern implementation code is provided for educational purposes.
-
----
-
-**"Space: the final frontier..."**
-
-This game stands as a testament to the creativity and ingenuity of early computer gaming, when a high school student with access to a mainframe computer could create something that would influence gaming for decades to come.
+The modern implementation is licensed under [MIT](LICENSE). The third-party material and trademark limits described above apply separately.
